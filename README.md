@@ -48,36 +48,42 @@
 
 
 ## **Tampilan Aplikasi**
-<img src="docs/data_mobil.png" width="450">
-# **Integrasi CRUD di Halaman**
+Integrasi CRUD di Halaman
 - Halaman utama menampilkan tabel daftar mobil dengan kolom No, Foto, Merk, Warna, Harga, dan Aksi.
 - Foto diambil dari folder gambar/ sesuai data di database.
 - Edit memungkinkan mengubah data mobil, sedangkan Hapus menghapus data dari database.
 - Semua data diambil menggunakan class Database, sehingga CRUD berjalan modular, aman, dan terstruktur.
+<img src="docs/data_mobil.png" width="450">
 
 
-<img src="docs/tambah.png" width="450">
-# **Tambah Data Mobil**
+
+
+Tambah Data Mobil
 - Halaman tambah.php digunakan untuk menambahkan mobil baru ke database.
 - Form dibuat menggunakan class Form, sehingga field untuk Merk, Warna, Harga, dan Foto dapat ditampilkan secara dinamis.
 - Setelah user mengisi form dan menekan Submit, data akan disimpan ke database melalui class Database.
 - Foto mobil di-upload ke folder gambar/ dan nama file disimpan di kolom foto database.
 - Setelah berhasil, data baru langsung muncul di tabel daftar mobil pada halaman utama.
+<img src="docs/tambah.png" width="450">
 
 
-<img src="docs/edit_data.png" width="450">
-# **Edit Data Mobil**
+
+
+Edit Data Mobil
 - Halaman ubah.php digunakan untuk mengedit data mobil yang sudah ada di database.
 - Form diisi otomatis dengan data mobil yang dipilih menggunakan class Database (getById($id)).
 - User dapat mengubah Merk, Warna, Harga, atau Foto mobil.
 - Setelah menekan Submit, data akan diperbarui di database menggunakan method update() dari class Database.
 - Jika foto diubah, file baru akan disimpan di folder gambar/, dan file lama bisa diganti.
 - Perubahan langsung terlihat di tabel daftar mobil pada halaman utama.
+<img src="docs/edit_data.png" width="450">
 
 
-<img src="docs/hapus.png" width="450">
-# **Hapus Data Mobil**
+
+
+Hapus Data Mobil
 - Halaman hapus.php digunakan untuk menghapus data mobil berdasarkan ID.
 - Proses dilakukan lewat method delete($id) di class Mobil.
 - Setelah dihapus, sistem menyimpan pesan notifikasi di session.
 - Halaman kemudian dialihkan kembali ke index.php, dan daftar mobil diperbarui.
+<img src="docs/hapus.png" width="450">
